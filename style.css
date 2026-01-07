@@ -1,0 +1,52 @@
+/* Custom styles that can't be done with Tailwind */
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1E40AF;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #1a3a9a;
+}
+
+/* Animation for buttons */
+.btn-hover-effect {
+    transition: all 0.3s ease;
+    transform: translateY(0);
+}
+
+.btn-hover-effect:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Pulse animation for CTA */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(62, 142, 255, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(62, 142, 255, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(62, 142, 255, 0);
+    }
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
