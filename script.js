@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', function() {
         estimateForm.addEventListener('submit', function(e) {
             e.preventDefault();
             // Here you would normally send the form data to your backend
-            alert('درخواست شما با موفقیت ثبت شد! به زودی با شما تماس خواهیم گرفت.');
+            alert('ابتدا ثبت نام کنید!');
             this.reset();
         });
     }

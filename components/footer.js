@@ -95,7 +95,6 @@ class CustomFooter extends HTMLElement {
                 <li><a href="#" class="footer-link text-gray-400 hover:text-white flex items-center"><i data-feather="chevron-left" class="w-4 h-4 ml-1"></i> ساخت و ساز</a></li>
                 <li><a href="#" class="footer-link text-gray-400 hover:text-white flex items-center"><i data-feather="chevron-left" class="w-4 h-4 ml-1"></i> بازسازی</a></li>
                 <li><a href="#" class="footer-link text-gray-400 hover:text-white flex items-center"><i data-feather="chevron-left" class="w-4 h-4 ml-1"></i> نوسازی</a></li>
-                <li><a href="#" class="footer-link text-gray-400 hover:text-white flex items-center"><i data-feather="chevron-left" class="w-4 h-4 ml-1"></i> تعمیرات</a></li>
               </ul>
             </div>
             
