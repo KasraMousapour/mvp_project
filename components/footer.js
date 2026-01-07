@@ -1,7 +1,6 @@
 class CustomFooter extends HTMLElement {
   connectedCallback() {
-    this.attachShadow({ mode: 'open' });
-    this.shadowRoot.innerHTML = `
+    this.innerHTML = `
       <style>
         footer {
           background: linear-gradient(135deg, #1e293b, #0f172a);
