@@ -1,7 +1,7 @@
 // Main JavaScript file
 document.addEventListener('DOMContentLoaded', function() {
     // Header scroll effect
-    const header = document.querySelector('custom-header').shadowRoot.querySelector('header');
+    const header = document.querySelector('custom-header').querySelector('header');
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
             header.classList.add('scrolled');
