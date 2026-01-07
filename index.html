@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BuildWise | تخمین هوشمند هزینه ساخت و ساز</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
     <script src="https://unpkg.com/feather-icons"></script>
@@ -88,7 +90,8 @@
                     </div>
                     <div>
                         <label class="block text-gray-700 mb-2">موقعیت جغرافیایی</label>
-                        <input type="text" class="w-full p-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="مثلاً تهران، منطقه 3">
+                        <div id="map" class="w-full h-64 rounded-lg border border-gray-300 mb-4"></div> 
+                        <input id="location" name="location" type="text" class="w-full p-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="موقعیت انتخاب شده" readonly>                        
                     </div>
                     <div>
                         <label class="block text-gray-700 mb-2">توضیحات اضافی (اختیاری)</label>
@@ -252,5 +255,16 @@
 <script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
 <script src="script.js"></script>
 <script src="components/header.js"></script>
+<script> const map = L.map('map').setView([35.6892, 51.3890], 12); // Tehran default 
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+             attribution: '© OpenStreetMap contributors'
+              }).addTo(map);
+        let marker;
+        map.on('click', function(e) {
+             if (marker) marker.remove();
+              marker = L.marker(e.latlng).addTo(map);
+               document.getElementById('location').value = `${e.latlng.lat}, ${e.latlng.lng}`;
+                });
+</script>
 <script>feather.replace();</script>
 </html>
